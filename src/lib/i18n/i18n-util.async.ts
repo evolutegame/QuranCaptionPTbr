@@ -12,6 +12,7 @@ const localeTranslationLoaders = {
 	es: () => import('./es/index.js'),
 	fr: () => import('./fr/index.js'),
 	id: () => import('./id/index.js'),
+	pt: () => import('./pt/index.js'),
 	tr: () => import('./tr/index.js'),
 	zh: () => import('./zh/index.js')
 };
